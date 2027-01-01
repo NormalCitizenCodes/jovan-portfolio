@@ -56,7 +56,7 @@ body{padding-bottom:110px}
 /* Rotate and crop */
 dialog.crop{padding:0;background:#0d0d0d;color:#fff;overflow:hidden}
 dialog.crop[open]{display:grid;grid-template-rows:minmax(0,1fr) auto;gap:0}
-.crop .stage{display:grid;place-items:center;min-height:0;min-width:0;overflow:hidden}
+.crop .stage{cursor:grab;touch-action:none;user-select:none;-webkit-user-select:none;display:grid;place-items:center;min-height:0;min-width:0;overflow:hidden}
 .crop .sheet{position:relative;overflow:hidden}
 .crop .sheet canvas{display:block;width:100%;height:100%}
 .crop .frame{position:absolute;box-shadow:0 0 0 9999px rgb(0 0 0/.62);outline:2px solid #fff;outline-offset:-2px;cursor:move;touch-action:none;
@@ -70,6 +70,10 @@ dialog.crop[open]{display:grid;grid-template-rows:minmax(0,1fr) auto;gap:0}
 .crop .sw{left:0;bottom:0;cursor:nesw-resize;transform:scaleY(-1)}
 .crop .se{right:0;bottom:0;cursor:nwse-resize;transform:scale(-1)}
 .crop .tools{display:grid;gap:10px;width:100%;max-width:620px;margin:0 auto;padding:14px 16px calc(16px + env(safe-area-inset-bottom))}
+.crop .stage:active{cursor:grabbing}
+.crop .lean{display:flex;align-items:center;gap:12px;font-size:16px;white-space:nowrap}
+.crop .lean input{flex:1;min-width:0;height:36px;margin:0;accent-color:#fff;cursor:pointer}
+.crop .lean output{width:3.2em;text-align:right;font-variant-numeric:tabular-nums}
 .crop .keys{display:flex;gap:8px}
 .crop .keys button{flex:1 1 auto;padding:11px 8px;font-size:16px;white-space:nowrap}
 .crop .plain{border-color:rgb(255 255 255/.55);color:#fff}

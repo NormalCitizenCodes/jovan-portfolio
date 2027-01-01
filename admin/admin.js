@@ -1,7 +1,7 @@
 // Gallery admin: edits photos.json and the image files, then saves them to GitHub as one change.
 // The site rebuilds itself from there. There is no server: the key stays in this browser and goes only to GitHub.
 import { file, layOut, makeShot, sizesOf } from '../photography/collage.js';
-import { crop, isPlain } from './crop.js';
+import { crop, isPlain, zoomFor } from './crop.js';
 
 const REPO = 'NormalCitizenCodes/jovan-portfolio';
 const BRANCH = 'main';
@@ -165,16 +165,18 @@ async function open(f) {
   return img;
 }
 // Turns and cuts the photo at full size, or as large as this device can draw
-function cut(img, { turn, box }) {
+function cut(img, { turn, tilt = 0, box }) {
   const side = turn % 2, W = side ? img.naturalHeight : img.naturalWidth, H = side ? img.naturalWidth : img.naturalHeight;
-  const w = Math.max(1, Math.round(box.w * W)), h = Math.max(1, Math.round(box.h * H));
+  // A tilted photo has to lose its edges; keeping its own pixel size means nothing is stretched
+  const zoom = zoomFor(tilt, W, H), fw = W / zoom, fh = H / zoom;
+  const w = Math.max(1, Math.round(box.w * fw)), h = Math.max(1, Math.round(box.h * fh));
   for (const scale of [1, Math.min(1, Math.sqrt(16e6 / (w * h)))]) {
     const canvas = el('canvas', { width: Math.round(w * scale), height: Math.round(h * scale) });
     const ctx = canvas.getContext('2d');
     ctx.imageSmoothingQuality = 'high';
     ctx.scale(canvas.width / w, canvas.height / h);
-    ctx.translate(W / 2 - Math.round(box.x * W), H / 2 - Math.round(box.y * H));
-    ctx.rotate(turn * Math.PI / 2);
+    ctx.translate(fw / 2 - Math.round(box.x * fw), fh / 2 - Math.round(box.y * fh));
+    ctx.rotate(turn * Math.PI / 2 + tilt * Math.PI / 180);
     ctx.drawImage(img, -img.naturalWidth / 2, -img.naturalHeight / 2);
     if (isDrawn(canvas)) return canvas;
   }
