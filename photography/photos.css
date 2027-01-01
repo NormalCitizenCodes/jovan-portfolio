@@ -42,7 +42,7 @@ body{--edge:12px}
 .book>h2{font:400 clamp(36px,10vw,60px)/1.1 Lora,Georgia,serif;letter-spacing:-.025em}
 .book>p:not(.end){margin:14px 0 26px;max-width:34ch}
 .book-ways{display:grid;gap:10px}
-.book-ways .pill{display:flex;justify-content:center;align-items:center;gap:10px;min-height:54px;padding:0 24px}
+.book-ways .pill{display:flex;justify-content:center;align-items:center;gap:10px;min-height:54px;padding:0 24px;white-space:nowrap}
 .book-ways svg{width:22px;height:22px;fill:currentColor}
 .book-ways .plain{background:none;border:1px solid #000;color:#000}
 .book-ways .plain:hover{background:#000;color:#fff}
@@ -78,7 +78,7 @@ dialog.photo::backdrop{background:#0d0d0d}
   .line{max-width:calc(var(--sum)*80vh)}
   .shot img{transition:transform .5s cubic-bezier(.2,.7,.3,1)}
   .shot:hover img{transform:scale(1.02)}
-  .book-ways{display:flex}
+  .book-ways{display:flex;flex-wrap:wrap}
 }
 @media (prefers-reduced-motion:no-preference){
   @keyframes lift{from{opacity:0;transform:translateY(20px)}}
