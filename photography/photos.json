@@ -63,54 +63,6 @@
    ]
   },
   {
-   "id": "events",
-   "name": "Events",
-   "photos": [
-    {
-     "id": "events-2",
-     "w": 1600,
-     "h": 2400,
-     "c": "#97518e",
-     "alt": "Guitarist and percussionist on stage under a large lit star"
-    },
-    {
-     "id": "events-3",
-     "w": 1600,
-     "h": 2400,
-     "c": "#635449",
-     "alt": "Violinist playing in front of a clothing stall"
-    },
-    {
-     "id": "events-4",
-     "w": 1600,
-     "h": 2400,
-     "c": "#6e6d6e",
-     "alt": "Coloured star lanterns strung over a food market"
-    },
-    {
-     "id": "events-5",
-     "w": 1600,
-     "h": 2400,
-     "c": "#716a6a",
-     "alt": "Woven hat lamps hanging over market stalls at dusk"
-    },
-    {
-     "id": "events-6",
-     "w": 1600,
-     "h": 2400,
-     "c": "#443332",
-     "alt": "People ordering at a brightly lit grill stall at night"
-    },
-    {
-     "id": "events-7",
-     "w": 1600,
-     "h": 2400,
-     "c": "#384f68",
-     "alt": "Guitarist at the microphone in teal and red stage light"
-    }
-   ]
-  },
-  {
    "id": "food",
    "name": "Food",
    "photos": [
@@ -166,14 +118,57 @@
    ]
   },
   {
+   "id": "events",
+   "name": "Events",
+   "photos": [
+    {
+     "id": "events-3",
+     "w": 1600,
+     "h": 2400,
+     "c": "#635449",
+     "alt": "Violinist playing in front of a clothing stall"
+    },
+    {
+     "id": "events-6",
+     "w": 1600,
+     "h": 2400,
+     "c": "#443332",
+     "alt": "People ordering at a brightly lit grill stall at night"
+    },
+    {
+     "id": "events-7",
+     "w": 1600,
+     "h": 2400,
+     "c": "#384f68",
+     "alt": "Guitarist at the microphone in teal and red stage light"
+    },
+    {
+     "id": "p-myd5l8qk-t2qzi",
+     "w": 1600,
+     "h": 2504,
+     "c": "#b77402",
+     "alt": "",
+     "o": 1
+    },
+    {
+     "id": "p-myd5lqps-56dj3",
+     "w": 1600,
+     "h": 2400,
+     "c": "#52514f",
+     "alt": "",
+     "o": 1
+    }
+   ]
+  },
+  {
    "id": "places",
    "name": "Places",
    "photos": [
     {
-     "id": "places-1",
-     "w": 2400,
-     "h": 1600,
-     "c": "#9e8f77",
+     "id": "p-myd5gtr9-tw595",
+     "w": 2334,
+     "h": 1556,
+     "c": "#f2e5c8",
      "alt": "Outrigger boats on a silver sea under a low sun"
     },
     {
@@ -198,11 +193,28 @@
      "alt": "Orange and white outrigger boat in calm water"
     },
     {
-     "id": "places-5",
+     "id": "p-myd5n3k6-qyati",
+     "w": 1600,
+     "h": 2400,
+     "c": "#e8d3ac",
+     "alt": "",
+     "o": 1
+    },
+    {
+     "id": "p-myd5pqj1-wkve4",
+     "w": 1600,
+     "h": 2344,
+     "c": "#b8bbb8",
+     "alt": "",
+     "o": 1
+    },
+    {
+     "id": "p-myd5nm1w-k40dx",
      "w": 2400,
      "h": 1600,
-     "c": "#6d848a",
-     "alt": "Two palm trees above a green coastline"
+     "c": "#333642",
+     "alt": "",
+     "o": 1
     }
    ]
   },
