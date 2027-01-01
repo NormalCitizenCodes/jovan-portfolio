@@ -1,6 +1,6 @@
 // Gallery admin: edits photos.json and the image files, then saves them to GitHub as one change.
 // The site rebuilds itself from there. There is no server: the key stays in this browser and goes only to GitHub.
-import { file, layOut, makeShot } from '../collage.js';
+import { file, layOut, makeShot } from '../photography/collage.js';
 
 const REPO = 'NormalCitizenCodes/jovan-portfolio';
 const BRANCH = 'main';
@@ -82,7 +82,7 @@ async function watchLive() {
   for (let i = 0; i < 40 && want === JSON.stringify(base); i++) {
     await new Promise(r => setTimeout(r, 8000));
     try {
-      if (JSON.stringify(await (await fetch(`../photos.json?${Date.now()}`, { cache: 'no-store' })).json()) !== want) continue;
+      if (JSON.stringify(await (await fetch(`../photography/photos.json?${Date.now()}`, { cache: 'no-store' })).json()) !== want) continue;
       if (!changes()) say('Your changes are live.');
       return;
     } catch { /* try again */ }
@@ -203,7 +203,7 @@ function drawSave() {
   $('work').inert = $('panel').inert = busy;
 }
 const wide = matchMedia('(min-width:821px)');
-const address = p => size => fresh.get(p.id)?.[size].url || `../${file(p, size)}`;
+const address = p => size => fresh.get(p.id)?.[size].url || `../photography/${file(p, size)}`;
 function shotOf(p, set) {
   const shot = makeShot(p, set.name, address(p));
   const img = shot.firstChild;

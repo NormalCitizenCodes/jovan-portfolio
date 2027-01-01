@@ -1,4 +1,4 @@
-/* Admin page. The collage itself is styled by ../photos.css, so what you see is what visitors get */
+/* Admin page. The collage itself is styled by ../photography/photos.css, so what you see is what visitors get */
 [hidden]{display:none!important}
 body{padding-bottom:110px}
 .top{display:flex;justify-content:space-between;align-items:center;gap:12px;padding:14px var(--side)}
