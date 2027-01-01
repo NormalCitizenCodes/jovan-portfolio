@@ -5,6 +5,14 @@
    "name": "People",
    "photos": [
     {
+     "id": "p-myda4yru-xkc4d",
+     "w": 1080,
+     "h": 1440,
+     "c": "#b98670",
+     "alt": "",
+     "o": 1
+    },
+    {
      "id": "people-1",
      "w": 2400,
      "h": 1600,
@@ -18,22 +26,6 @@
      "h": 2400,
      "c": "#94938e",
      "alt": "Man in glasses and a black jersey looking out from a pier",
-     "o": 1
-    },
-    {
-     "id": "people-3",
-     "w": 1600,
-     "h": 2400,
-     "c": "#967957",
-     "alt": "Silhouette in a striped shirt and cap against an orange sky",
-     "o": 1
-    },
-    {
-     "id": "people-4",
-     "w": 1600,
-     "h": 2400,
-     "c": "#896348",
-     "alt": "Man smiling down at a bowl of ramen",
      "o": 1
     },
     {
@@ -53,19 +45,51 @@
      "o": 1
     },
     {
-     "id": "people-7",
-     "w": 1600,
-     "h": 2400,
-     "c": "#83705c",
-     "alt": "Man in a dark shirt leaning on a railing, lit from the side",
-     "o": 1
-    },
-    {
      "id": "people-9",
      "w": 1600,
      "h": 2400,
      "c": "#747c69",
      "alt": "Person in a striped shirt, hands on head, looking over green hills to the sea",
+     "o": 1
+    },
+    {
+     "id": "p-myda4yly-mbqu8",
+     "w": 2400,
+     "h": 1600,
+     "c": "#a67355",
+     "alt": "",
+     "o": 1
+    },
+    {
+     "id": "p-myda4yxr-f62vg",
+     "w": 1080,
+     "h": 1440,
+     "c": "#806e69",
+     "alt": "",
+     "o": 1
+    },
+    {
+     "id": "p-myda4z3u-so0xi",
+     "w": 1080,
+     "h": 1440,
+     "c": "#b98268",
+     "alt": "",
+     "o": 1
+    },
+    {
+     "id": "p-myda4z8b-jq8q3",
+     "w": 1080,
+     "h": 1440,
+     "c": "#c1c3c2",
+     "alt": "",
+     "o": 1
+    },
+    {
+     "id": "p-myda4zh3-5csdj",
+     "w": 1365,
+     "h": 2047,
+     "c": "#2a2b24",
+     "alt": "",
      "o": 1
     }
    ]
