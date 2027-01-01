@@ -54,25 +54,11 @@
      "alt": "Man in a dark shirt leaning on a railing, lit from the side"
     },
     {
-     "id": "people-8",
-     "w": 2400,
-     "h": 1600,
-     "c": "#495355",
-     "alt": "Man standing on a ledge above the coast with the sun low behind him"
-    },
-    {
      "id": "people-9",
      "w": 1600,
      "h": 2400,
      "c": "#747c69",
      "alt": "Person in a striped shirt, hands on head, looking over green hills to the sea"
-    },
-    {
-     "id": "people-10",
-     "w": 1600,
-     "h": 2400,
-     "c": "#595755",
-     "alt": "Person walking down a long corridor towards the light"
     }
    ]
   },
@@ -80,13 +66,6 @@
    "id": "events",
    "name": "Events",
    "photos": [
-    {
-     "id": "events-1",
-     "w": 2400,
-     "h": 1600,
-     "c": "#392c22",
-     "alt": "Pasko sa Moalboal arch and lit Christmas trees at night"
-    },
     {
      "id": "events-2",
      "w": 1600,
