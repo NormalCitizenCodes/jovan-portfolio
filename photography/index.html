@@ -1,0 +1,70 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<!-- This page is not linked from the main site. This line also asks search engines to leave it out. -->
+<meta name="robots" content="noindex">
+<link rel="icon" type="image/png" href="../images/tab-black.png" media="(prefers-color-scheme: light)">
+<link rel="icon" type="image/png" href="../images/tab-white.png" media="(prefers-color-scheme: dark)">
+<title>Photography by Jovan Andalan</title>
+<meta name="description" content="Portraits, events, food, places and city photos by Jovan “Van” Andalan.">
+<!-- The preview people see when the link is sent in a chat -->
+<meta property="og:type" content="website">
+<meta property="og:title" content="Photography by Jovan Andalan">
+<meta property="og:description" content="Portraits, events, food, places and city photos by Jovan “Van” Andalan.">
+<meta property="og:url" content="https://normalcitizencodes.github.io/jovan-portfolio/photography/">
+<meta property="og:image" content="https://normalcitizencodes.github.io/jovan-portfolio/photography/images/share.jpg">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="stylesheet" href="../style.css">
+<link rel="stylesheet" href="photos.css">
+<link rel="preload" href="photos.json" as="fetch" crossorigin>
+</head>
+<body>
+<a class="skip" href="#gallery">Skip to the photos</a>
+
+<header class="cover" id="top">
+  <!-- Three layers: the sunset, the title, then the same photo's mountains in front of it -->
+  <div class="scene">
+    <picture>
+      <source media="(orientation:landscape)" srcset="images/sunset-2-m.webp 1400w, images/sunset-2-l.webp 2400w" sizes="100vw" width="2400" height="1600">
+      <img src="images/sunset-1-m.webp" srcset="images/sunset-1-m.webp 1000w, images/sunset-1-l.webp 1600w" sizes="130vw" width="1600" height="2400" alt="The sun setting behind a mountain ridge, orange sky over dark sea" fetchpriority="high">
+    </picture>
+    <i class="warm"></i>
+    <h1><img src="images/gallery.svg" alt="Gallery" width="269" height="44"></h1>
+    <picture class="ridge">
+      <source media="(orientation:landscape)" srcset="images/ridge-2-m.webp 1400w, images/ridge-2-l.webp 2400w" sizes="100vw">
+      <img src="images/ridge-1-m.webp" srcset="images/ridge-1-m.webp 1000w, images/ridge-1-l.webp 1600w" sizes="130vw" alt="">
+    </picture>
+  </div>
+  <a class="home" href="../" aria-label="Jovan Andalan, main site"><img src="../images/logo.webp" alt="" width="270" height="240"></a>
+  <p class="by">Photography by Jovan “Van” Andalan</p>
+</header>
+
+<!-- The categories and photos come from photos.json, which the admin page edits -->
+<nav class="sets" aria-label="Photo categories"></nav>
+
+<main id="gallery"></main>
+
+<footer class="contact book" id="contact">
+  <h2>Like what you see?</h2>
+  <p>Tell me what you need photographed and when, and I’ll write back.</p>
+  <div class="book-ways">
+    <a class="pill" href="https://m.me/Jovan221" target="_blank" rel="noopener"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M.001 11.639C.001 4.949 5.241 0 12.001 0S24 4.95 24 11.639c0 6.689-5.240 11.638-12 11.638-1.210 0-2.380-.16-3.470-.46a.96.96 0 0 0-.64.05l-2.390 1.050a.96.96 0 0 1-1.350-.85l-.07-2.140a.97.97 0 0 0-.32-.68A11.390 11.389 0 0 1 .002 11.640zm8.320-2.190-3.520 5.600c-.35.53.32 1.139.82.75l3.790-2.870c.26-.2.6-.2.87 0l2.800 2.100c.84.63 2.040.4 2.600-.48l3.520-5.600c.35-.53-.32-1.130-.82-.75l-3.790 2.870c-.25.2-.6.2-.86 0l-2.800-2.100a1.800 1.800 0 0 0-2.610.48z"/></svg>Message me</a>
+    <a class="pill plain" href="mailto:andalanjovan@gmail.com?subject=Photography">andalanjovan@gmail.com</a>
+  </div>
+  <p class="end"><img src="../images/logo.webp" alt="" width="270" height="240" loading="lazy"><span>© 2027 Jovan Andalan</span><a href="#top">Back to top <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 20V4M5 11l7-7 7 7"/></svg></a></p>
+</footer>
+
+<dialog id="photo" class="photo" aria-label="Photo viewer">
+  <div class="track" tabindex="-1"></div>
+  <p class="where" aria-live="polite"></p>
+  <button type="button" class="shut" aria-label="Close"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 5l14 14M19 5L5 19"/></svg></button>
+  <button type="button" class="go" data-go="-1" aria-label="Previous photo"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M15 4l-8 8 8 8"/></svg></button>
+  <button type="button" class="go" data-go="1" aria-label="Next photo"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M9 4l8 8-8 8"/></svg></button>
+</dialog>
+<script type="module" src="photos.js"></script>
+</body>
+</html>

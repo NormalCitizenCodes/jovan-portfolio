@@ -1,0 +1,54 @@
+/* Admin page. The collage itself is styled by ../photos.css, so what you see is what visitors get */
+[hidden]{display:none!important}
+body{padding-bottom:110px}
+.top{display:flex;justify-content:space-between;align-items:center;gap:12px;padding:14px var(--side)}
+.top h1{font:400 24px/1.2 Lora,Georgia,serif;letter-spacing:-.02em}
+.top p{display:flex;align-items:center;gap:14px;font-size:16px;white-space:nowrap}
+@media (max-width:420px){.top{gap:8px}.top h1{font-size:20px;white-space:nowrap}.top p{gap:10px;font-size:15px}}
+.top button{background:none;border:0;padding:10px 0;text-decoration:underline;text-underline-offset:.25em;cursor:pointer}
+.plain{background:none;border:1px solid #000;border-radius:99px;padding:11px 18px;line-height:1.3;cursor:pointer}
+.plain:hover{background:#000;color:#fff}
+.plain:disabled,.pill:disabled{opacity:.4;pointer-events:none}
+
+#door{max-width:560px;margin:0 auto;padding-top:40px}
+#door h2{margin-bottom:20px;font:400 44px/1.1 Lora,Georgia,serif}
+#door form{margin:0}
+#door input[type=password]{display:block;width:100%;margin-top:8px;padding:14px;font:inherit;background:#fff;border:1px solid #8a8a8a;border-radius:12px}
+.tick{display:flex;align-items:center;gap:10px}
+.tick input{width:22px;height:22px;accent-color:#000}
+.say{min-height:1.5em}
+#door details{margin-top:14px;border-top:1px solid var(--line);padding:20px 0}
+#door summary{cursor:pointer;padding:6px 0}
+#door ol{margin:14px 0;padding-left:1.3em}
+#door li{margin-bottom:10px}
+
+#sets .set>header{display:flex;flex-wrap:wrap;align-items:center;gap:10px;margin:0 calc(var(--side) - var(--edge)) 14px}
+#sets .set h2{margin:0 auto 0 0;font:400 34px/1.15 Lora,Georgia,serif;letter-spacing:-.02em;overflow-wrap:anywhere}
+#sets .plain{padding:9px 16px;font-size:16px}
+#sets .shot{cursor:pointer;position:relative}
+#sets .shot:hover img{transform:none}
+#sets .shot.on{outline:4px solid #000;outline-offset:3px;z-index:1}
+#sets .shot.new::after{content:"New";position:absolute;left:8px;top:8px;padding:3px 10px;border-radius:99px;background:#fff;color:#000;font-size:14px}
+.none{margin:0 calc(var(--side) - var(--edge));padding:26px;border:1px dashed #6f6f6f;border-radius:12px;text-align:center}
+.more{padding:20px var(--side)}
+
+/* Editing panel and save bar sit at the bottom, within reach of a thumb */
+#save,#panel{position:fixed;z-index:10;left:0;right:0;bottom:0;background:#fff;box-shadow:0 -6px 30px rgb(0 0 0/.16)}
+#save{display:flex;align-items:center;gap:10px;padding:12px 16px calc(12px + env(safe-area-inset-bottom))}
+#save p{margin-right:auto;font-size:16px;line-height:1.3}
+#panel{z-index:11;max-height:70dvh;overflow:auto;padding:16px 16px calc(16px + env(safe-area-inset-bottom));border-radius:22px 22px 0 0}
+#panel .in{max-width:640px;margin:0 auto;display:grid;gap:14px}
+#panel .head{display:flex;justify-content:space-between;align-items:center;gap:12px}
+#panel h3{font-size:24px}
+#panel .keys{display:flex;flex-wrap:wrap;gap:8px}
+#panel .keys .plain{flex:1 0 auto}
+#panel label{font-size:16px}
+#panel input,#panel select{display:block;width:100%;margin-top:6px;padding:12px;font:inherit;font-size:17px;color:#000;background:var(--paper);border:1px solid #8a8a8a;border-radius:12px}
+#panel .gone{color:#a30000;border-color:#a30000}
+#panel .gone:hover{background:#a30000;color:#fff}
+@media (min-width:821px){
+  #panel{left:auto;right:24px;bottom:24px;width:420px;border-radius:22px}
+  #save{justify-content:flex-end;padding-inline:var(--side)}
+  body:has(#panel:not([hidden])) #save{padding-right:470px}
+}
+@media (max-width:600px){#save{flex-wrap:wrap}#save p{flex:1 0 100%}#save button{flex:1}}

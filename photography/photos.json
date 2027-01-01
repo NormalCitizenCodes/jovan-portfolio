@@ -1,0 +1,286 @@
+{
+ "categories": [
+  {
+   "id": "people",
+   "name": "People",
+   "photos": [
+    {
+     "id": "people-1",
+     "w": 2400,
+     "h": 1600,
+     "c": "#9c9789",
+     "alt": "Silhouette of a man eating ice cream by the sea, boats behind him"
+    },
+    {
+     "id": "people-2",
+     "w": 1600,
+     "h": 2400,
+     "c": "#94938e",
+     "alt": "Man in glasses and a black jersey looking out from a pier"
+    },
+    {
+     "id": "people-3",
+     "w": 1600,
+     "h": 2400,
+     "c": "#967957",
+     "alt": "Silhouette in a striped shirt and cap against an orange sky"
+    },
+    {
+     "id": "people-4",
+     "w": 1600,
+     "h": 2400,
+     "c": "#896348",
+     "alt": "Man smiling down at a bowl of ramen"
+    },
+    {
+     "id": "people-5",
+     "w": 1600,
+     "h": 2400,
+     "c": "#a39275",
+     "alt": "Silhouette of a man sitting cross-legged on a sea wall at sunset"
+    },
+    {
+     "id": "people-6",
+     "w": 1600,
+     "h": 2400,
+     "c": "#8d704e",
+     "alt": "Person in a cap seen from behind, facing a golden sunset"
+    },
+    {
+     "id": "people-7",
+     "w": 1600,
+     "h": 2400,
+     "c": "#83705c",
+     "alt": "Man in a dark shirt leaning on a railing, lit from the side"
+    },
+    {
+     "id": "people-8",
+     "w": 2400,
+     "h": 1600,
+     "c": "#495355",
+     "alt": "Man standing on a ledge above the coast with the sun low behind him"
+    },
+    {
+     "id": "people-9",
+     "w": 1600,
+     "h": 2400,
+     "c": "#747c69",
+     "alt": "Person in a striped shirt, hands on head, looking over green hills to the sea"
+    },
+    {
+     "id": "people-10",
+     "w": 1600,
+     "h": 2400,
+     "c": "#595755",
+     "alt": "Person walking down a long corridor towards the light"
+    }
+   ]
+  },
+  {
+   "id": "events",
+   "name": "Events",
+   "photos": [
+    {
+     "id": "events-1",
+     "w": 2400,
+     "h": 1600,
+     "c": "#392c22",
+     "alt": "Pasko sa Moalboal arch and lit Christmas trees at night"
+    },
+    {
+     "id": "events-2",
+     "w": 1600,
+     "h": 2400,
+     "c": "#97518e",
+     "alt": "Guitarist and percussionist on stage under a large lit star"
+    },
+    {
+     "id": "events-3",
+     "w": 1600,
+     "h": 2400,
+     "c": "#635449",
+     "alt": "Violinist playing in front of a clothing stall"
+    },
+    {
+     "id": "events-4",
+     "w": 1600,
+     "h": 2400,
+     "c": "#6e6d6e",
+     "alt": "Coloured star lanterns strung over a food market"
+    },
+    {
+     "id": "events-5",
+     "w": 1600,
+     "h": 2400,
+     "c": "#716a6a",
+     "alt": "Woven hat lamps hanging over market stalls at dusk"
+    },
+    {
+     "id": "events-6",
+     "w": 1600,
+     "h": 2400,
+     "c": "#443332",
+     "alt": "People ordering at a brightly lit grill stall at night"
+    },
+    {
+     "id": "events-7",
+     "w": 1600,
+     "h": 2400,
+     "c": "#384f68",
+     "alt": "Guitarist at the microphone in teal and red stage light"
+    }
+   ]
+  },
+  {
+   "id": "food",
+   "name": "Food",
+   "photos": [
+    {
+     "id": "food-1",
+     "w": 2400,
+     "h": 1600,
+     "c": "#805c41",
+     "alt": "Bento box, sushi rolls and two ramen bowls on a table"
+    },
+    {
+     "id": "food-2",
+     "w": 1600,
+     "h": 2400,
+     "c": "#906c4b",
+     "alt": "Six sushi rolls in orange roe with wasabi and ginger"
+    },
+    {
+     "id": "food-3",
+     "w": 1600,
+     "h": 2400,
+     "c": "#8b573a",
+     "alt": "Chicken katsu bento with rice and salad"
+    },
+    {
+     "id": "food-4",
+     "w": 1600,
+     "h": 2400,
+     "c": "#947251",
+     "alt": "Katsu and egg bowl topped with spring onion"
+    },
+    {
+     "id": "food-5",
+     "w": 1600,
+     "h": 2400,
+     "c": "#6f523c",
+     "alt": "Chopsticks lifting noodles from a ramen bowl"
+    },
+    {
+     "id": "food-6",
+     "w": 1600,
+     "h": 2400,
+     "c": "#6f6a6c",
+     "alt": "Hands holding a red cup of vanilla ice cream"
+    },
+    {
+     "id": "food-7",
+     "w": 1600,
+     "h": 2400,
+     "c": "#8c7561",
+     "alt": "Glazed barbecue skewers piled on a plate"
+    }
+   ]
+  },
+  {
+   "id": "places",
+   "name": "Places",
+   "photos": [
+    {
+     "id": "places-1",
+     "w": 2400,
+     "h": 1600,
+     "c": "#9e8f77",
+     "alt": "Outrigger boats on a silver sea under a low sun"
+    },
+    {
+     "id": "places-2",
+     "w": 1600,
+     "h": 2400,
+     "c": "#77828b",
+     "alt": "White sand beach under a deep blue sky"
+    },
+    {
+     "id": "places-3",
+     "w": 1600,
+     "h": 2400,
+     "c": "#8b8a8e",
+     "alt": "Pink clouds behind a dark hill with towers"
+    },
+    {
+     "id": "places-4",
+     "w": 2400,
+     "h": 1600,
+     "c": "#7d7365",
+     "alt": "Orange and white outrigger boat in calm water"
+    },
+    {
+     "id": "places-5",
+     "w": 2400,
+     "h": 1600,
+     "c": "#6d848a",
+     "alt": "Two palm trees above a green coastline"
+    }
+   ]
+  },
+  {
+   "id": "city",
+   "name": "City",
+   "photos": [
+    {
+     "id": "city-1",
+     "w": 1600,
+     "h": 2400,
+     "c": "#5b5767",
+     "alt": "Blue glass tower under a pink and violet sky"
+    },
+    {
+     "id": "city-2",
+     "w": 1600,
+     "h": 2400,
+     "c": "#44646f",
+     "alt": "Sunlit cream and green tower against a deep blue sky"
+    },
+    {
+     "id": "city-3",
+     "w": 1600,
+     "h": 2400,
+     "c": "#524947",
+     "alt": "Pink dusk sky between two buildings"
+    },
+    {
+     "id": "city-4",
+     "w": 1600,
+     "h": 2400,
+     "c": "#3a3f44",
+     "alt": "Sunset glowing between two apartment blocks"
+    },
+    {
+     "id": "city-5",
+     "w": 2400,
+     "h": 1600,
+     "c": "#6e8192",
+     "alt": "Looking straight up a tall apartment building"
+    },
+    {
+     "id": "city-6",
+     "w": 1600,
+     "h": 2400,
+     "c": "#78857d",
+     "alt": "Church tower with a green roof and white cross above a tree"
+    },
+    {
+     "id": "city-7",
+     "w": 1600,
+     "h": 2400,
+     "c": "#6f6a67",
+     "alt": "Street lamp glowing beside office buildings at dusk"
+    }
+   ]
+  }
+ ]
+}

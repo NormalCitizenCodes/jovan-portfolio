@@ -1,0 +1,59 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex">
+<!-- This page may only talk to this site and to GitHub, and only runs its own script -->
+<meta http-equiv="Content-Security-Policy" content="default-src 'self'; connect-src 'self' https://api.github.com; img-src 'self' blob: data: https://raw.githubusercontent.com; style-src 'self' 'unsafe-inline'; form-action 'none'; base-uri 'none'">
+<meta name="referrer" content="no-referrer">
+<link rel="icon" type="image/png" href="../../images/tab-black.png" media="(prefers-color-scheme: light)">
+<link rel="icon" type="image/png" href="../../images/tab-white.png" media="(prefers-color-scheme: dark)">
+<title>Gallery admin</title>
+<link rel="stylesheet" href="../../style.css">
+<link rel="stylesheet" href="../photos.css">
+<link rel="stylesheet" href="admin.css">
+</head>
+<body>
+<header class="top">
+  <h1>Gallery admin</h1>
+  <p><a href="../" target="_blank" rel="noopener">View gallery</a> <button type="button" id="out" hidden>Sign out</button></p>
+</header>
+
+<section id="door" hidden>
+  <h2>Sign in</h2>
+  <form id="signin">
+    <label>Your GitHub key<input type="password" id="key" autocomplete="current-password" spellcheck="false" required></label>
+    <label class="tick"><input type="checkbox" id="stay">Keep me signed in on this device</label>
+    <button class="pill" type="submit">Sign in</button>
+    <p class="say" role="status"></p>
+  </form>
+  <details>
+    <summary>First time? Make your key</summary>
+    <ol>
+      <li><a href="https://github.com/settings/personal-access-tokens/new?name=Gallery%20admin&amp;description=Lets%20my%20gallery%20admin%20page%20save%20photos&amp;expires_in=366&amp;contents=write" target="_blank" rel="noopener">Open GitHub’s key page</a>. Most of it is filled in for you.</li>
+      <li>Under <b>Repository access</b>, pick <b>Only select repositories</b>, then choose <b>jovan-portfolio</b>.</li>
+      <li>Press <b>Generate token</b>, copy the key and paste it above. Save it in your password manager, because GitHub shows it only once.</li>
+    </ol>
+    <p>The key can only change this one website. It works for a year, then you make a new one. Don’t share it with anyone.</p>
+  </details>
+</section>
+
+<main id="work" hidden>
+  <div id="sets"></div>
+  <p class="more"><button type="button" class="plain" id="new-set">Add a category</button></p>
+</main>
+
+<div id="panel" role="region" aria-label="Edit" hidden></div>
+
+<div id="save" hidden>
+  <p role="status"></p>
+  <button type="button" class="plain" id="undo">Undo</button>
+  <button type="button" class="pill" id="publish">Publish</button>
+</div>
+
+<input type="file" id="pick" accept="image/*" hidden>
+<noscript>This page needs JavaScript.</noscript>
+<script type="module" src="admin.js"></script>
+</body>
+</html>
