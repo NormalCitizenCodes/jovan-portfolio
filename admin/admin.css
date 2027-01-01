@@ -52,3 +52,27 @@ body{padding-bottom:110px}
   body:has(#panel:not([hidden])) #save{padding-right:470px}
 }
 @media (max-width:600px){#save{flex-wrap:wrap}#save p{flex:1 0 100%}#save button{flex:1}}
+
+/* Rotate and crop */
+dialog.crop{padding:0;background:#0d0d0d;color:#fff;overflow:hidden}
+dialog.crop[open]{display:grid;grid-template-rows:minmax(0,1fr) auto;gap:0}
+.crop .stage{display:grid;place-items:center;min-height:0;min-width:0;overflow:hidden}
+.crop .sheet{position:relative;overflow:hidden}
+.crop .sheet canvas{display:block;width:100%;height:100%}
+.crop .frame{position:absolute;box-shadow:0 0 0 9999px rgb(0 0 0/.62);outline:2px solid #fff;outline-offset:-2px;cursor:move;touch-action:none;
+  background:linear-gradient(90deg,transparent 33.2%,rgb(255 255 255/.45) 33.2% 33.5%,transparent 33.5% 66.5%,rgb(255 255 255/.45) 66.5% 66.8%,transparent 66.8%),linear-gradient(transparent 33.2%,rgb(255 255 255/.45) 33.2% 33.5%,transparent 33.5% 66.5%,rgb(255 255 255/.45) 66.5% 66.8%,transparent 66.8%)}
+.crop .frame:focus-visible{outline-width:4px;outline-offset:-4px}
+/* Corners: a big area to touch around a small mark */
+.crop .frame i{position:absolute;width:44px;height:44px;touch-action:none}
+.crop .frame i::after{content:"";position:absolute;inset:0 auto auto 0;width:22px;height:22px;border:solid #fff;border-width:6px 0 0 6px}
+.crop .nw{left:0;top:0;cursor:nwse-resize}
+.crop .ne{right:0;top:0;cursor:nesw-resize;transform:scaleX(-1)}
+.crop .sw{left:0;bottom:0;cursor:nesw-resize;transform:scaleY(-1)}
+.crop .se{right:0;bottom:0;cursor:nwse-resize;transform:scale(-1)}
+.crop .tools{display:grid;gap:10px;width:100%;max-width:620px;margin:0 auto;padding:14px 16px calc(16px + env(safe-area-inset-bottom))}
+.crop .keys{display:flex;gap:8px}
+.crop .keys button{flex:1 1 auto;padding:11px 8px;font-size:16px;white-space:nowrap}
+.crop .plain{border-color:rgb(255 255 255/.55);color:#fff}
+.crop .plain:hover,.crop .plain[aria-pressed=true],.crop .pill{background:#fff;color:#000;border:1px solid #fff}
+.crop :focus-visible{outline-color:#fff;box-shadow:0 0 0 7px #000}
+.crop .frame:focus-visible{box-shadow:0 0 0 9999px rgb(0 0 0/.62)}

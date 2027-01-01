@@ -91,9 +91,29 @@ function fill(i) {
   full.addEventListener('load', () => small.remove());
   slides[i].append(small, full);
 }
+// The full-size copy is heavy, so it loads only once the screen can show more than the large one holds:
+// when someone zooms in, or on a big sharp display
+function sharpen() {
+  const shot = shots[at], slide = slides[at];
+  if (!viewer.open || !shot.dataset.best || slide.querySelector('.best')) return;
+  const img = shot.querySelector('img');
+  const r = img.width / img.height, large = Math.min(img.getAttribute('width'), 2400);
+  const shown = Math.min(slide.clientWidth, slide.clientHeight * r) * devicePixelRatio * (window.visualViewport?.scale || 1);
+  if (shown <= large * 1.05) return;
+  const best = new Image();
+  best.className = 'best';
+  best.alt = '';
+  best.src = shot.dataset.best;
+  // It goes on top once it is ready, so nothing flickers
+  best.decode().then(() => { if (slides[at] === slide && !slide.querySelector('.best')) slide.append(best); }, () => {});
+}
+window.visualViewport?.addEventListener('resize', sharpen);
 function settle(i) {
   at = i;
   [i, i + 1, i - 1].forEach(fill);
+  // Full-size photos use a lot of a phone's memory, so only the one being looked at keeps it
+  slides.forEach((s, j) => { if (j !== i) s.querySelector('.best')?.remove(); });
+  sharpen();
   const set = shots[i].closest('.set');
   const group = [...set.querySelectorAll('.shot')];
   where.textContent = `${set.querySelector('h2').textContent}, ${group.indexOf(shots[i]) + 1} of ${group.length}`;

@@ -29,7 +29,9 @@ export function rows(photos, phone) {
   return out;
 }
 
-export const file = (p, size) => `images/${p.id}-${size}.${p.x || 'webp'}`;
+// Each photo has a small, medium and large copy. Photos marked "o" also have a full-size one, always a JPG
+export const sizesOf = p => p.o ? ['s', 'm', 'l', 'o'] : ['s', 'm', 'l'];
+export const file = (p, size) => `images/${p.id}-${size}.${size === 'o' ? 'jpg' : p.x || 'webp'}`;
 
 export function makeShot(p, category, url = size => file(p, size)) {
   const shot = document.createElement('button');
@@ -38,6 +40,7 @@ export function makeShot(p, category, url = size => file(p, size)) {
   shot.style.setProperty('--r', ratio(p).toFixed(4));
   shot.style.setProperty('--c', p.c);
   shot.dataset.full = url('l');
+  if (p.o) shot.dataset.best = url('o');
   const img = new Image(p.w, p.h);
   img.loading = 'lazy';
   img.decoding = 'async';
