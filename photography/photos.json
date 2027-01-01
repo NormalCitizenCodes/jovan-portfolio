@@ -9,56 +9,64 @@
      "w": 2400,
      "h": 1600,
      "c": "#9c9789",
-     "alt": "Silhouette of a man eating ice cream by the sea, boats behind him"
+     "alt": "Silhouette of a man eating ice cream by the sea, boats behind him",
+     "o": 1
     },
     {
      "id": "people-2",
      "w": 1600,
      "h": 2400,
      "c": "#94938e",
-     "alt": "Man in glasses and a black jersey looking out from a pier"
+     "alt": "Man in glasses and a black jersey looking out from a pier",
+     "o": 1
     },
     {
      "id": "people-3",
      "w": 1600,
      "h": 2400,
      "c": "#967957",
-     "alt": "Silhouette in a striped shirt and cap against an orange sky"
+     "alt": "Silhouette in a striped shirt and cap against an orange sky",
+     "o": 1
     },
     {
      "id": "people-4",
      "w": 1600,
      "h": 2400,
      "c": "#896348",
-     "alt": "Man smiling down at a bowl of ramen"
+     "alt": "Man smiling down at a bowl of ramen",
+     "o": 1
     },
     {
      "id": "people-5",
      "w": 1600,
      "h": 2400,
      "c": "#a39275",
-     "alt": "Silhouette of a man sitting cross-legged on a sea wall at sunset"
+     "alt": "Silhouette of a man sitting cross-legged on a sea wall at sunset",
+     "o": 1
     },
     {
      "id": "people-6",
      "w": 1600,
      "h": 2400,
      "c": "#8d704e",
-     "alt": "Person in a cap seen from behind, facing a golden sunset"
+     "alt": "Person in a cap seen from behind, facing a golden sunset",
+     "o": 1
     },
     {
      "id": "people-7",
      "w": 1600,
      "h": 2400,
      "c": "#83705c",
-     "alt": "Man in a dark shirt leaning on a railing, lit from the side"
+     "alt": "Man in a dark shirt leaning on a railing, lit from the side",
+     "o": 1
     },
     {
      "id": "people-9",
      "w": 1600,
      "h": 2400,
      "c": "#747c69",
-     "alt": "Person in a striped shirt, hands on head, looking over green hills to the sea"
+     "alt": "Person in a striped shirt, hands on head, looking over green hills to the sea",
+     "o": 1
     }
    ]
   },
@@ -71,49 +79,56 @@
      "w": 2400,
      "h": 1600,
      "c": "#805c41",
-     "alt": "Bento box, sushi rolls and two ramen bowls on a table"
+     "alt": "Bento box, sushi rolls and two ramen bowls on a table",
+     "o": 1
     },
     {
      "id": "food-2",
      "w": 1600,
      "h": 2400,
      "c": "#906c4b",
-     "alt": "Six sushi rolls in orange roe with wasabi and ginger"
+     "alt": "Six sushi rolls in orange roe with wasabi and ginger",
+     "o": 1
     },
     {
      "id": "food-3",
      "w": 1600,
      "h": 2400,
      "c": "#8b573a",
-     "alt": "Chicken katsu bento with rice and salad"
+     "alt": "Chicken katsu bento with rice and salad",
+     "o": 1
     },
     {
      "id": "food-4",
      "w": 1600,
      "h": 2400,
      "c": "#947251",
-     "alt": "Katsu and egg bowl topped with spring onion"
+     "alt": "Katsu and egg bowl topped with spring onion",
+     "o": 1
     },
     {
      "id": "food-5",
      "w": 1600,
      "h": 2400,
      "c": "#6f523c",
-     "alt": "Chopsticks lifting noodles from a ramen bowl"
+     "alt": "Chopsticks lifting noodles from a ramen bowl",
+     "o": 1
     },
     {
      "id": "food-6",
      "w": 1600,
      "h": 2400,
      "c": "#6f6a6c",
-     "alt": "Hands holding a red cup of vanilla ice cream"
+     "alt": "Hands holding a red cup of vanilla ice cream",
+     "o": 1
     },
     {
      "id": "food-7",
      "w": 1600,
      "h": 2400,
      "c": "#8c7561",
-     "alt": "Glazed barbecue skewers piled on a plate"
+     "alt": "Glazed barbecue skewers piled on a plate",
+     "o": 1
     }
    ]
   },
@@ -126,21 +141,24 @@
      "w": 1600,
      "h": 2400,
      "c": "#635449",
-     "alt": "Violinist playing in front of a clothing stall"
+     "alt": "Violinist playing in front of a clothing stall",
+     "o": 1
     },
     {
      "id": "events-6",
      "w": 1600,
      "h": 2400,
      "c": "#443332",
-     "alt": "People ordering at a brightly lit grill stall at night"
+     "alt": "People ordering at a brightly lit grill stall at night",
+     "o": 1
     },
     {
      "id": "events-7",
      "w": 1600,
      "h": 2400,
      "c": "#384f68",
-     "alt": "Guitarist at the microphone in teal and red stage light"
+     "alt": "Guitarist at the microphone in teal and red stage light",
+     "o": 1
     },
     {
      "id": "p-myd5l8qk-t2qzi",
@@ -183,14 +201,16 @@
      "w": 1600,
      "h": 2400,
      "c": "#8b8a8e",
-     "alt": "Pink clouds behind a dark hill with towers"
+     "alt": "Pink clouds behind a dark hill with towers",
+     "o": 1
     },
     {
      "id": "places-4",
      "w": 2400,
      "h": 1600,
      "c": "#7d7365",
-     "alt": "Orange and white outrigger boat in calm water"
+     "alt": "Orange and white outrigger boat in calm water",
+     "o": 1
     },
     {
      "id": "p-myd5n3k6-qyati",
@@ -227,28 +247,32 @@
      "w": 1600,
      "h": 2400,
      "c": "#5b5767",
-     "alt": "Blue glass tower under a pink and violet sky"
+     "alt": "Blue glass tower under a pink and violet sky",
+     "o": 1
     },
     {
      "id": "city-2",
      "w": 1600,
      "h": 2400,
      "c": "#44646f",
-     "alt": "Sunlit cream and green tower against a deep blue sky"
+     "alt": "Sunlit cream and green tower against a deep blue sky",
+     "o": 1
     },
     {
      "id": "city-3",
      "w": 1600,
      "h": 2400,
      "c": "#524947",
-     "alt": "Pink dusk sky between two buildings"
+     "alt": "Pink dusk sky between two buildings",
+     "o": 1
     },
     {
      "id": "city-4",
      "w": 1600,
      "h": 2400,
      "c": "#3a3f44",
-     "alt": "Sunset glowing between two apartment blocks"
+     "alt": "Sunset glowing between two apartment blocks",
+     "o": 1
     },
     {
      "id": "p-myd55v33-04rky",
@@ -262,14 +286,16 @@
      "w": 1600,
      "h": 2400,
      "c": "#78857d",
-     "alt": "Church tower with a green roof and white cross above a tree"
+     "alt": "Church tower with a green roof and white cross above a tree",
+     "o": 1
     },
     {
      "id": "city-7",
      "w": 1600,
      "h": 2400,
      "c": "#6f6a67",
-     "alt": "Street lamp glowing beside office buildings at dusk"
+     "alt": "Street lamp glowing beside office buildings at dusk",
+     "o": 1
     }
    ]
   }
