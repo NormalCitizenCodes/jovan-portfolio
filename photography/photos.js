@@ -1,4 +1,4 @@
-import { layOut, makeShot } from './collage.js';
+import { layOut, makeShot } from './collage.js?v=2';
 
 // The title sets behind the mountains as the page scrolls away
 const title = document.querySelector('.cover h1');

@@ -19,7 +19,8 @@
 <meta property="og:image:height" content="630">
 <meta name="twitter:card" content="summary_large_image">
 <link rel="stylesheet" href="../style.css">
-<link rel="stylesheet" href="photos.css">
+<!-- After changing a file, raise every ?v= number (here and in the imports) so browsers fetch the new one at once -->
+<link rel="stylesheet" href="photos.css?v=2">
 <link rel="preload" href="photos.json" as="fetch" crossorigin>
 </head>
 <body>
@@ -66,6 +67,6 @@
   <button type="button" class="go" data-go="-1" aria-label="Previous photo"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M15 4l-8 8 8 8"/></svg></button>
   <button type="button" class="go" data-go="1" aria-label="Next photo"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M9 4l8 8-8 8"/></svg></button>
 </dialog>
-<script type="module" src="photos.js"></script>
+<script type="module" src="photos.js?v=2"></script>
 </body>
 </html>

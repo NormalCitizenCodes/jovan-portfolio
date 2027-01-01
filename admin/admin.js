@@ -1,7 +1,7 @@
 // Gallery admin: edits photos.json and the image files, then saves them to GitHub as one change.
 // The site rebuilds itself from there. There is no server: the key stays in this browser and goes only to GitHub.
-import { file, layOut, makeShot, sizesOf } from '../photography/collage.js';
-import { crop, isPlain, zoomFor } from './crop.js';
+import { file, layOut, makeShot, sizesOf } from '../photography/collage.js?v=2';
+import { crop, isPlain, zoomFor } from './crop.js?v=2';
 
 const REPO = 'NormalCitizenCodes/jovan-portfolio';
 const BRANCH = 'main';
